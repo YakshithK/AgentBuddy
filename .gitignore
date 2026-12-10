@@ -1,0 +1,7 @@
+/.vscode/
+*.kicad_prl
+*.lck
+**/.history/
+*-backups/
+/AgentBuddy.step
+/AgentBuddy_Exploded.step

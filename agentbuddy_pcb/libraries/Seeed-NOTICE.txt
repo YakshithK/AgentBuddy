@@ -1,0 +1,5 @@
+XIAO nRF52840 KiCad symbol and footprint by Seeed Studio.
+Source: https://github.com/Seeed-Studio/OPL_Kicad_Library
+License: CC BY-SA 4.0. See Seeed-LICENSE.txt.
+The project library includes the selected symbol and footprint. The footprint
+points to the project-local copy of the XIAO model used in the board design.
