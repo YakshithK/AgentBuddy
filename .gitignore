@@ -1,4 +1,5 @@
 /.vscode/
+/_scratch/
 *.kicad_prl
 *.lck
 **/.history/
