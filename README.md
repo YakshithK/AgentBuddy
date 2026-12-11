@@ -41,7 +41,7 @@ I designed a simple cube with the screen recessed into the front and the PCB tuc
 
 ![Exploded AgentBuddy assembly](images/exploded.png)
 
-[Assembled STEP](CAD/AgentBuddy.step) · [Exploded STEP](CAD/AgentBuddy_Exploded.step) · [Editable Fusion archive](AgentBuddy_Case.f3z)
+[Assembled STEP](CAD/AgentBuddy.step) · [Exploded STEP](CAD/AgentBuddy_Exploded.step) · [Editable Fusion archive](CAD/AgentBuddy_Case.f3z)
 
 ## Firmware
 
